@@ -1,0 +1,6 @@
+INFO: Server started
+INFO: User logged in
+WARNING: Disk space running low
+ERROR: Database connection failed
+INFO: Connection restored
+ERROR: Authentication failed
